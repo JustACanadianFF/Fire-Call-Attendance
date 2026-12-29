@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.justacanadianff.twa",
+        "sha256_cert_fingerprints": ["94:31:57:5B:93:AB:20:67:6B:56:FC:DC:5C:67:67:7A:C0:23:ED:C7:DB:16:37:12:B5:77:E3:D9:D8:FB:9E:7D"]
+      }
+    }]
