@@ -1,6 +1,6 @@
 {
-  "name": "Caserne Call Tracker",
-  "short_name": "Caserne",
+  "name": "Fire Call Attendance",
+  "short_name": "FCA",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
