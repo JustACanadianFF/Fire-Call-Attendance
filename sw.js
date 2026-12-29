@@ -1,7 +1,7 @@
 const CACHE_NAME = 'caserne-pwa-v2';
 const ASSETS = [
   './',
-  './manifest. json'
+  './manifest.json',
   './index.html',
   './1798396152296.png'
 ];
