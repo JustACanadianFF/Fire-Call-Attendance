@@ -1,9 +1,9 @@
-const CACHE_NAME = 'caserne-pwa-v2';
+const CACHE_NAME = 'caserne-pwa-v3';
 const ASSETS = [
   './',
-  './manifest.json',
   './index.html',
-  './1798396152296.png'
+  './manifest.json',
+  './icon-512.png'
 ];
 self.addEventListener('install', (event) => {
   event.waitUntil(
