@@ -1,12 +1,10 @@
-const CACHE_NAME = 'caserne-pwa-v1';
+const CACHE_NAME = 'caserne-pwa-v2';
 const ASSETS = [
   './',
+  './manifest. json'
   './index.html',
-  './manifest.json',
-  './icon-192.png',
-  './icon-512.png'
+  './1798396152296.png'
 ];
-
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
